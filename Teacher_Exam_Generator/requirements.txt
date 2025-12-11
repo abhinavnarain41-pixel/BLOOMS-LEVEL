@@ -1,0 +1,4 @@
+fpdf
+PySimpleGUI
+sentence-transformers
+torch

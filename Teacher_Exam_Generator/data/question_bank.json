@@ -1,0 +1,14 @@
+[
+    {
+        "id": 1,
+        "question": "What is AI?",
+        "topic": "AI",
+        "bloom_level": "Remember"
+    },
+    {
+        "id": 2,
+        "question": "Explain supervised learning.",
+        "topic": "AI",
+        "bloom_level": "Understand"
+    }
+]
